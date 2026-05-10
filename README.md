@@ -1,4 +1,4 @@
-# 📚 Books Price Tracker
+#  Books Price Tracker
 
 A production-style data extraction pipeline that scrapes product listings from [books.toscrape.com](https://books.toscrape.com), normalizes the data, stores it in SQLite, and runs automated QA checks.
 
@@ -58,13 +58,13 @@ pytest tests/ -v
 ==================================================
 
 [1/3] Initializing database...
-  ✅ Database ready
+   Database ready
 
 [2/3] Scraping books.toscrape.com (5 pages)...
   Scraping page 1: https://books.toscrape.com/catalogue/page-1.html
     → Found 20 books
   ...
-  ✅ Saved 100 books to database
+  Saved 100 books to database
 
 [3/3] Running QA checks...
 
@@ -75,16 +75,16 @@ pytest tests/ -v
   Checks passed     : 7
   Checks failed     : 0
 --------------------------------------------------
-  ✅  Minimum record count
-  ✅  No missing titles
-  ✅  All prices positive
-  ✅  Ratings in range 1–5
-  ✅  All URLs are HTTPS
-  ✅  Prices in expected range (£0–£100)
-  ✅  No duplicate URLs
+  Minimum record count
+  No missing titles
+  All prices positive
+  Ratings in range 1–5
+  All URLs are HTTPS
+  Prices in expected range (£0–£100)
+  No duplicate URLs
 ==================================================
 
-  🎉 All checks passed! Data pipeline is healthy.
+   All checks passed! Data pipeline is healthy.
 ```
 
 ---
